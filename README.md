@@ -6,35 +6,6 @@
 
 Software Engineer building event-driven, distributed, and AI-powered systems. I work across Java and Spring Boot microservices, real-time data pipelines, JVM performance, Kafka and IBM MQ, financial analytics, and voice-enabled applications.
 
-## Experience
-
-### Morgan Stanley (via Wissen Technology) - Software Engineer
-
-**June 2025 - Present | Bengaluru, India**
-
-- Redesigned the Inventory Calculator as an event-driven Java and Spring Boot pipeline using IBM MQ, reducing event-processing latency from 13 minutes to 40 ms.
-- Improved JVM memory behavior in a 75 GB heap by diagnosing heap spikes, removing empty-event publication, and eliminating redundant downstream processing.
-- Achieved 99.82%, 98.90%, and 99.44% automated cross-region reconciliation accuracy across three valuation views.
-- Delivered historical inventory and pricing backfill pipelines processing more than 500,000 records.
-- Built OpenTelemetry instrumentation and Grafana dashboards for per-phase latency and bottleneck detection.
-- Managed London and New York production releases and led a zero-disruption AQ7-to-AQ9 migration across five London hosts.
-
-### Zmed Healthcare - Software Engineer
-
-**April 2025 - June 2025 | Bengaluru, India**
-
-- Integrated real-time communication with Philips and GE patient monitors using Kafka and WebSockets.
-- Built live, interactive React and SciChart visualizations for high-frequency patient vitals.
-- Developed JavaScript-based IP camera controls for pan, tilt, zoom, and AI-assisted object detection.
-
-### Axxela Research and Analytics - Software Development Engineer
-
-**July 2023 - July 2024 | Bengaluru, India**
-
-- Built a Java, Spring Boot, Spring Data JPA, and PostgreSQL portfolio analysis platform for low-latency financial analytics.
-- Architected an Apache Kafka notification system and Jenkins CI/CD pipelines, improving deployment throughput.
-- Refactored core services with object-oriented design patterns, optimized SQL, and secured APIs with Spring Security and JWT.
-
 ## Featured Projects
 
 - **Voice AI Receptionist & Scheduling Engine** - Autonomous voice receptionist for appointment booking, cancellation, and conflict handling using Python, Vapi, Gemini, Flask, Google Calendar, and Google Sheets.
@@ -62,14 +33,3 @@ Software Engineer building event-driven, distributed, and AI-powered systems. I 
 **Indian Institute of Technology (BHU), Varanasi**  
 Bachelor of Technology, Metallurgical Engineering  
 2019 - 2023
-
-## Certifications
-
-- Discrete Mathematics - 90% - NPTEL, IIT Madras (2026)
-- Algorithmic Graph Theory and Data Structures - 77% - NPTEL, IIT Madras (2026)
-
-## Achievements
-
-- Morgan Stanley PFT India Innovation Award for re-architecting the event-driven Inventory Calculator.
-- Global Rank 1830 in Google Kick Start 2022, Round B.
-- Vice-Captain of the IIT (BHU) Football Team (2021-2022), Silver Medal at Spardha.
