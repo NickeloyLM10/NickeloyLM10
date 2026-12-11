@@ -18,8 +18,7 @@ I build event-driven and distributed systems across Java microservices, real-tim
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| **Voice AI Receptionist & Scheduling Engine** | Autonomous appointment booking, schedule conflict detection, and cancellation handling. | `Python` `Vapi` `Gemini` `Flask` `Google APIs` |
-| [**Maple Street Receptionist**](https://github.com/NickeloyLM10/maple-street-receptionist) | AI text and voice receptionist for availability checks, appointments, FAQs, escalations, and call logging. | `AI` `Voice` `Web` |
+| [**Maple Street Voice AI Receptionist**](https://github.com/NickeloyLM10/maple-street-receptionist) | Autonomous appointment booking, schedule conflict detection, cancellation handling, FAQs, and call logging. | `Python` `Vapi` `Gemini` `Flask` `Google APIs` |
 | [**Trading Platform**](https://github.com/NickeloyLM10/TradingPlatform) | Market platform for traders, portfolios, stocks, trades, transactions, and event logs. | `Java` `Spring` `Kafka` |
 | [**Data Wrangler**](https://github.com/NickeloyLM10/wrangler_assignment) | Java data transformation platform for cleansing, filtering, and enriching records. | `Java` `Data Processing` |
 | [**Expense Tracker**](https://github.com/NickeloyLM10/Expense-Tracker) | REST API for budgets and expenses with authentication, pagination, and filtering. | `Spring Boot` `JWT` `MySQL` |
